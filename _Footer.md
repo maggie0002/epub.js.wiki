@@ -1,1 +1,1 @@
-Foot
+Footer
